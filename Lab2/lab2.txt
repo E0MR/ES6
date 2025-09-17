@@ -1,0 +1,7 @@
+Promises
+  a. Make your own interface to create tabs and display usernames by requesting users from the link below using Ajax ES6 fetch function: 
+    https://jsonplaceholder.typicode.com/users
+Note: handle the response with promises using then and catch methods.
+
+2) iterabtor
+Create an iterable object by implementing @@iterator method i.e. Symbol.iterator, so that you can use for..of and retrieve its properties. retrieving the object properties and its values.
